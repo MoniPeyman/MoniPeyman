@@ -1,16 +1,20 @@
-## Hi there 👋
+# Moni Peyman
 
-<!--
-**Mahtajpeyman/Mahtajpeyman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I explore how commercial problems in industrial technology can be translated into practical workflows, decision models and measurable experiments.
 
-Here are some ideas to get you started:
+My focus is technology commercialization, business strategy and AI-assisted workflow development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+| Project | Business problem and approach | |
+| --- | --- | --- |
+| [Industrial Growth Engine](https://github.com/Mahtajpeyman/industrial-growth-engine) | Prioritise industrial B2B accounts through evidence-based qualification, automated intake and human-reviewed outreach. | [Live demo](https://mahtajpeyman.github.io/industrial-growth-engine/demo/) |
+| [Grain Quality GTM Engineering](https://github.com/Mahtajpeyman/grain-quality-gtm-engineering) | Model a machine-vision venture's account qualification and revenue operations using fictional customer scenarios. | [Live demo](https://mahtajpeyman.github.io/grain-quality-gtm-engineering/demo/) |
+
+## Methods and tools
+
+- **Commercial:** customer discovery, market segmentation, ICP scoring and business modelling.
+- **Automation:** AI-assisted prototyping, prompt design, n8n, REST APIs and webhooks.
+- **Evaluation:** Python-based workflows, automated tests, reproducible benchmarks and documentation.
+
+Public portfolio examples use synthetic data. Each project documents the distinction between tested functionality, simulated integrations and future work.
