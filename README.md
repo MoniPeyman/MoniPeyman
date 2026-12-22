@@ -17,4 +17,4 @@ My focus is technology commercialization, business strategy and AI-assisted work
 - **Automation:** AI-assisted prototyping, prompt design, n8n, REST APIs and webhooks.
 - **Evaluation:** Python-based workflows, automated tests, reproducible benchmarks and documentation.
 
-Public portfolio examples use synthetic data. Each project documents the distinction between tested functionality, simulated integrations and future work.
+Public portfolio examples use synthetic data and were built with AI assistance. Each project documents the distinction between tested functionality, simulated integrations and future work.
