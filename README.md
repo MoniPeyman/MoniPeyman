@@ -1,8 +1,10 @@
 # Moni Peyman
 
-I explore how commercial problems in industrial technology can be translated into practical workflows, decision models and measurable experiments.
+I work on the commercial side of early technology: finding who needs it, why, and what to test next.
 
-My focus is technology commercialization, business strategy and AI-assisted workflow development.
+At HYBIX, an early-stage X-ray sensing venture in Berlin, I lead business strategy and commercialisation. I am writing my master's thesis at TU Berlin and expect to graduate in summer semester 2027.
+
+[LinkedIn](https://www.linkedin.com/in/monipeyman/)
 
 ## Selected projects
 
