@@ -13,6 +13,7 @@ I am building toward AI GTM engineering: using AI and automation to make go-to-m
 | Project | Business problem and approach | |
 | --- | --- | --- |
 | [Industrial Growth Engine](https://github.com/MoniPeyman/industrial-growth-engine) | Prioritise industrial B2B accounts through evidence-based qualification, automated intake and human-reviewed outreach. | [Live demo](https://monipeyman.github.io/industrial-growth-engine/demo/) |
+| [Which segment first? A fictional case](https://github.com/MoniPeyman/grain-quality-gtm-engineering) | Choose a first customer segment for an energy-monitoring tool. All data invented. | [Live demo](https://monipeyman.github.io/grain-quality-gtm-engineering/demo/) |
 
 ## Methods and tools
 
