@@ -4,6 +4,8 @@ I work on the commercial side of early technology: finding who needs it, why, an
 
 At HYBIX, an early-stage X-ray sensing venture in Berlin, I lead business strategy and commercialisation. I am writing my master's thesis at TU Berlin and expect to graduate in summer semester 2027.
 
+I am building toward AI GTM engineering: using AI and automation to make go-to-market work systematic.
+
 [LinkedIn](https://www.linkedin.com/in/monipeyman/)
 
 ## Selected projects
