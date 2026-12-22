@@ -16,7 +16,8 @@ Where should a new energy-monitoring tool start?
 
 ## Now
 
-- Business strategy and commercialisation at HYBIX, X-ray sensing
+- Co-founder at HYBIX (X-ray sensing), leading business strategy and commercialisation
+- Learning n8n, Clay and HubSpot
 - Master's thesis at TU Berlin, graduating summer semester 2027
 
 <sub>Projects use invented data and were built with AI assistance.</sub>
