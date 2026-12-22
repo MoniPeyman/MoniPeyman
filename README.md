@@ -1,24 +1,22 @@
 # Moni Peyman
 
-I work on the commercial side of early technology: finding who needs it, why, and what to test next.
+**Go-to-market for early-stage technology. Building toward AI GTM engineering.**
 
-At HYBIX, an early-stage X-ray sensing venture in Berlin, I lead business strategy and commercialisation. I am writing my master's thesis at TU Berlin and expect to graduate in summer semester 2027.
+Berlin · [LinkedIn](https://www.linkedin.com/in/monipeyman/)
 
-I am building toward AI GTM engineering: using AI and automation to make go-to-market work systematic.
+## Projects
 
-[LinkedIn](https://www.linkedin.com/in/monipeyman/)
+### [Industrial Growth Engine](https://github.com/MoniPeyman/industrial-growth-engine)
+Which industrial accounts deserve attention first?
+[Live demo](https://monipeyman.github.io/industrial-growth-engine/demo/)
 
-## Selected projects
+### [Which segment first?](https://github.com/MoniPeyman/grain-quality-gtm-engineering)
+Where should a new energy-monitoring tool start?
+[Live demo](https://monipeyman.github.io/grain-quality-gtm-engineering/demo/)
 
-| Project | Business problem and approach | |
-| --- | --- | --- |
-| [Industrial Growth Engine](https://github.com/MoniPeyman/industrial-growth-engine) | Prioritise industrial B2B accounts through evidence-based qualification, automated intake and human-reviewed outreach. | [Live demo](https://monipeyman.github.io/industrial-growth-engine/demo/) |
-| [Which segment first? A fictional case](https://github.com/MoniPeyman/grain-quality-gtm-engineering) | Choose a first customer segment for an energy-monitoring tool. All data invented. | [Live demo](https://monipeyman.github.io/grain-quality-gtm-engineering/demo/) |
+## Now
 
-## Methods and tools
+- Business strategy and commercialisation at HYBIX, X-ray sensing
+- Master's thesis at TU Berlin, graduating summer semester 2027
 
-- **Commercial:** customer discovery, market segmentation, ICP scoring and business modelling.
-- **Automation:** AI-assisted prototyping, prompt design, n8n, REST APIs and webhooks.
-- **Evaluation:** Python-based workflows, automated tests, reproducible benchmarks and documentation.
-
-Public portfolio examples use synthetic data and were built with AI assistance. Each project documents the distinction between tested functionality, simulated integrations and future work.
+<sub>Projects use invented data and were built with AI assistance.</sub>
