@@ -8,8 +8,8 @@ My focus is technology commercialization, business strategy and AI-assisted work
 
 | Project | Business problem and approach | |
 | --- | --- | --- |
-| [Industrial Growth Engine](https://github.com/Mahtajpeyman/industrial-growth-engine) | Prioritise industrial B2B accounts through evidence-based qualification, automated intake and human-reviewed outreach. | [Live demo](https://mahtajpeyman.github.io/industrial-growth-engine/demo/) |
-| [Grain Quality GTM Engineering](https://github.com/Mahtajpeyman/grain-quality-gtm-engineering) | Model a machine-vision venture's account qualification and revenue operations using fictional customer scenarios. | [Live demo](https://mahtajpeyman.github.io/grain-quality-gtm-engineering/demo/) |
+| [Industrial Growth Engine](https://github.com/MoniPeyman/industrial-growth-engine) | Prioritise industrial B2B accounts through evidence-based qualification, automated intake and human-reviewed outreach. | [Live demo](https://monipeyman.github.io/industrial-growth-engine/demo/) |
+| [Grain Quality GTM Engineering](https://github.com/MoniPeyman/grain-quality-gtm-engineering) | Model a machine-vision venture's account qualification and revenue operations using fictional customer scenarios. | [Live demo](https://monipeyman.github.io/grain-quality-gtm-engineering/demo/) |
 
 ## Methods and tools
 
