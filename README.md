@@ -7,7 +7,7 @@ Berlin · [LinkedIn](https://www.linkedin.com/in/monipeyman/)
 ## Projects
 
 ### [Industrial Growth Engine](https://github.com/MoniPeyman/industrial-growth-engine)
-Which industrial accounts deserve attention first?
+Which industrial accounts should sales call first?
 [Live demo](https://monipeyman.github.io/industrial-growth-engine/demo/)
 
 ### [Which segment first?](https://github.com/MoniPeyman/grain-quality-gtm-engineering)
