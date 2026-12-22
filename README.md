@@ -1,6 +1,6 @@
 # Moni Peyman
 
-**Go-to-market for early-stage technology.**
+**Technology strategy and venture development.**
 
 Berlin · [LinkedIn](https://www.linkedin.com/in/monipeyman/)
 
@@ -16,7 +16,7 @@ Where should a new energy-monitoring tool start?
 
 ## Now
 
-- Co-founder at HYBIX (X-ray sensing), leading business strategy and commercialisation
+- Business strategy and commercialisation at HYBIX (X-ray sensing), as part of the founding team
 - Master's thesis at TU Berlin, graduating summer semester 2027
 
 <sub>Projects use invented data and were built with AI assistance.</sub>
