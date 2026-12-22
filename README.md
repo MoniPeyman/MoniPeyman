@@ -1,6 +1,6 @@
 # Moni Peyman
 
-**Go-to-market for early-stage technology. Building toward AI GTM engineering.**
+**Go-to-market for early-stage technology.**
 
 Berlin · [LinkedIn](https://www.linkedin.com/in/monipeyman/)
 
@@ -17,7 +17,6 @@ Where should a new energy-monitoring tool start?
 ## Now
 
 - Co-founder at HYBIX (X-ray sensing), leading business strategy and commercialisation
-- Learning n8n, Clay and HubSpot
 - Master's thesis at TU Berlin, graduating summer semester 2027
 
 <sub>Projects use invented data and were built with AI assistance.</sub>
