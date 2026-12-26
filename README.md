@@ -7,7 +7,7 @@ Berlin · [LinkedIn](https://www.linkedin.com/in/monipeyman/)
 ## Projects
 
 ### [Check every house, or only the risky ones?](https://github.com/MoniPeyman/first-time-right-home-energy)
-Installation quality without runaway after-sales cost.
+Installation quality without runaway after-sales cost. [Live demo](https://monipeyman.github.io/first-time-right-home-energy/)
 
 <a href="https://github.com/MoniPeyman/first-time-right-home-energy"><img src="assets/first-time-right.png" alt="A grid of 100 houses showing which are checked and which need a second visit" width="100%"></a>
 
